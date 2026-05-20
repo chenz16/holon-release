@@ -63,6 +63,10 @@ Personal is **local-first**: it runs on your machine and processes your data + c
 
 Hit the in-app **Feedback** button — it goes straight to our tracker.
 
+## For engineers
+
+Curious how it works under the hood? See [**TECHNICAL.md**](./TECHNICAL.md) — architecture, the team model, connectors, and privacy posture.
+
 ---
 
 *Beta · Windows first (macOS to follow).*
