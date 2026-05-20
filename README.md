@@ -1,12 +1,27 @@
 # Holon
 
-**Your own AI workforce — running on your machine.**
+## Your AI team. Connected to everyone else's.
 
-Holon is a **chat-first AI workforce console**. Instead of clicking through menus, you talk to a Desk AI that runs a small team of AI staff and gets the work done — think *Microsoft Teams + Outlook + Jira + a Cursor-style chat panel*, rebuilt from scratch around one idea:
+Holon gives you a **small, private team of AI workers** — and lets them work with the AI teams and real people of **everyone you trust**. The first **hybrid workforce that actually scales**.
 
-> **The owner has a team of AI staff who handle the bulk of the work.**
+> **Stop being the bottleneck.**
 
 🌐 **Website:** https://chenz16.github.io/Holon/
+
+---
+
+## Why Holon
+
+You shouldn't have to:
+- ❌ Manage prompts, graphs, routes, and tools yourself
+- ❌ Trust autonomous swarms with no human owner
+- ❌ Hand all your data and tools to a single vendor
+- ❌ Live with handoffs that fail silently
+
+Holon gives you instead:
+- ✅ A small, shallow team that's **easy to actually run**
+- ✅ A **connection layer** for your team and other people's teams
+- ✅ A **real human owner on every handoff**
 
 ---
 
@@ -14,19 +29,17 @@ Holon is a **chat-first AI workforce console**. Instead of clicking through menu
 
 | Edition | Status | For | Price |
 |---|---|---|---|
-| **Personal** | ✅ Available | Solo founders & small-business owners | **Free to download** |
-| **Cloud Business** | 🔜 Coming soon | Teams — multi-seat, managed, cross-desk handoffs | — |
+| **Personal** | ✅ Available | Individuals & small teams | **Free to download** |
+| **Cloud Business** | 🔜 Coming soon | Companies — multi-seat, managed, cross-team connections | — |
 
 ### Personal — free
-- Runs **locally on your own machine** — your chats, data, and connectors stay on your device.
-- Chat with a Desk AI that delegates to a flat team of AI staff.
+- Runs **locally on your own machine** — your data stays with you, not a vendor.
+- Your own small, private AI team that you can actually run.
 - Bring your own LLM key (or use the bundled trial in beta builds).
-- Optional **local** connectors: read your WeChat / email as context; Telegram remote control of your desk.
 
 ### Cloud Business — coming
-- Multi-seat teams with **cross-desk handoffs** (one desk dispatches work to another).
-- Managed hosting, SLA-tracked deliverables, budget / FinOps visibility.
-- For companies that want the workforce console without running it themselves.
+- Connect your team with **other people's teams** — SLA-tracked, a human owner on every handoff.
+- Managed hosting + multi-seat for companies.
 
 ---
 
@@ -38,16 +51,13 @@ Get the latest installer from the [**Releases**](../../releases) tab.
 |---|---|
 | Windows | `Holon-Setup-x.y.z.exe` |
 
-### Install (Windows)
-1. Download the `.exe` from the latest release.
-2. Run it. If SmartScreen warns (the beta build is unsigned) → **More info → Run anyway**.
-3. Finish the ~1-minute onboarding and start delegating.
+**Install (Windows):** download the `.exe` → run it (beta is unsigned; if SmartScreen warns → **More info → Run anyway**) → finish the ~1-minute onboarding.
 
 ---
 
 ## Privacy
 
-The Personal edition is **local-first**: it runs as a desktop app on *your* machine. Your conversations and any connected data (WeChat, email, …) are processed locally — they are **not** sent to a Holon server.
+Personal is **local-first**: it runs on your machine and processes your data + connectors locally — nothing is sent to a Holon server.
 
 ## Feedback
 
